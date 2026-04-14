@@ -6,7 +6,7 @@ services:
     image: citusdata/citus:11.2
     container_name: citus_coordinator
     ports:
-      - "5432:5432"
+      - "5433:5432"
     environment:
       POSTGRES_USER: admin
       POSTGRES_PASSWORD: admin

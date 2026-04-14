@@ -6,6 +6,13 @@ permitiendo fragmentar automáticamente los datos y distribuir las consultas de 
 
 ---
 
+## Integrantes
+
+- **Ivan Monterroza**
+- **Jhojan Marin**
+
+---
+
 ## Arquitectura
 
 - 1 Coordinator (puerto 5432)
